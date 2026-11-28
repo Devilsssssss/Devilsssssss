@@ -1,0 +1,17 @@
+<svg width="720" height="360" viewBox="0 0 720 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="30" y1="20" x2="690" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/><stop offset="0.56" stop-color="#152C54"/><stop offset="1" stop-color="#3B1D65"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="360" rx="28" fill="url(#bg)"/>
+  <circle cx="642" cy="46" r="118" fill="#7C3AED" fill-opacity="0.16"/>
+  <path d="M518 78L586 112L651 76M518 78V167L586 201V112M586 112V201L651 165V76" stroke="#60A5FA" stroke-width="3" opacity="0.8"/>
+  <circle cx="518" cy="78" r="7" fill="#38BDF8"/><circle cx="586" cy="112" r="7" fill="#60A5FA"/><circle cx="651" cy="76" r="7" fill="#A78BFA"/>
+  <rect x="46" y="52" width="52" height="6" rx="3" fill="#38BDF8"/>
+  <text x="46" y="118" fill="white" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="48" font-weight="700">钱柯彤</text>
+  <text x="46" y="174" fill="#BAE6FD" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="28" font-weight="600">智能体强化学习</text>
+  <text x="46" y="217" fill="#BAE6FD" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="28" font-weight="600">可验证大模型智能体</text>
+  <text x="46" y="275" fill="#CBD5E1" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="20">工具调用 · 后训练 · 可靠评测</text>
+  <text x="46" y="320" fill="#94A3B8" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="17">学习 → 行动 → 验证</text>
+</svg>

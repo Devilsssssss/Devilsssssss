@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="./assets/profile-header.svg" width="100%" alt="Ketong Qian — Agentic Reinforcement Learning and Verifiable AI Agents" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/profile-header-mobile.svg">
+    <img src="./assets/profile-header.svg" width="100%" alt="Ketong Qian — Agentic Reinforcement Learning and Verifiable AI Agents" />
+  </picture>
 </div>
 
 <p align="center">
@@ -37,32 +40,17 @@ B.Eng. in Communication Engineering · GPA **4.57 / 5.00** · Rank **2 / 96**
 
 ## Selected Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Devilsssssss/verifiable-tool-agent-rl">Verifiable Tool-Agent RL</a></h3>
-      <p>A stateful SQLite environment and strict post-training harness for studying multi-turn tool-use agents.</p>
-      <ul>
-        <li>10 executable tools across 5 retail task families</li>
-        <li>Independent verification of terminal state, policy compliance, target inspection, and reason codes</li>
-        <li>100% offline trajectory replay for reproducible auditing</li>
-        <li>Dual-seed GRPO gains of <strong>+25.8 pp</strong> and <strong>+19.2 pp</strong> on a fresh blind set</li>
-      </ul>
-      <p><code>Python</code> <code>SQLite</code> <code>TRL</code> <code>GRPO</code> <code>Agent Evaluation</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Devilsssssss/execution-feedback-code-repair">Execution-Feedback Code Repair</a></h3>
-      <p>A controlled study of whether execution feedback creates robust gains for small code-repair models.</p>
-      <ul>
-        <li>1,241 controlled training examples spanning real and AST-synthesized errors</li>
-        <li>AST-only and matched mixed-distribution comparisons</li>
-        <li>Docker / Bubblewrap sandboxed execution and hidden-test isolation</li>
-        <li>Paired bootstrap, permutation, and McNemar significance tests</li>
-      </ul>
-      <p><code>Qwen2.5-Coder</code> <code>QLoRA</code> <code>Docker</code> <code>HumanEvalFix</code></p>
-    </td>
-  </tr>
-</table>
+### [Verifiable Tool-Agent RL](https://github.com/Devilsssssss/verifiable-tool-agent-rl)
+
+A stateful SQLite environment and strict post-training harness for studying multi-turn tool-use agents. It combines 10 executable tools across 5 retail task families with independent checks for terminal state, policy compliance, target inspection, and reason codes. Every rollout supports offline replay, and the final sparse-reward GRPO setup produced dual-seed gains of **+25.8 pp** and **+19.2 pp** on a fresh blind set.
+
+`Python` `SQLite` `TRL` `GRPO` `Agent Evaluation`
+
+### [Execution-Feedback Code Repair](https://github.com/Devilsssssss/execution-feedback-code-repair)
+
+A controlled study of whether execution feedback creates robust gains for small code-repair models. The project builds 1,241 matched examples from real and AST-synthesized errors, isolates public and hidden tests in Docker / Bubblewrap sandboxes, and evaluates results using paired bootstrap, permutation, and McNemar significance tests.
+
+`Qwen2.5-Coder` `QLoRA` `Docker` `HumanEvalFix`
 
 ## Tech Stack
 

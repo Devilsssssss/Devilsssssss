@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="./assets/profile-header-zh.svg" width="100%" alt="钱柯彤 — 智能体强化学习与可验证大模型智能体" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/profile-header-mobile-zh.svg">
+    <img src="./assets/profile-header-zh.svg" width="100%" alt="钱柯彤 — 智能体强化学习与可验证大模型智能体" />
+  </picture>
 </div>
 
 <p align="center">
@@ -37,32 +40,17 @@
 
 ## 精选项目
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Devilsssssss/verifiable-tool-agent-rl">可验证 Tool-Agent RL</a></h3>
-      <p>用于研究多轮工具调用智能体的有状态 SQLite 环境与严格后训练框架。</p>
-      <ul>
-        <li>覆盖 5 类零售任务的 10 个可执行工具</li>
-        <li>独立验证数据库终态、策略合规、目标检查与理由码</li>
-        <li>支持 100% 离线轨迹重放与可复现审计</li>
-        <li>在全新盲测集上实现双 Seed GRPO 增益：<strong>+25.8 pp</strong> 与 <strong>+19.2 pp</strong></li>
-      </ul>
-      <p><code>Python</code> <code>SQLite</code> <code>TRL</code> <code>GRPO</code> <code>Agent 评测</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Devilsssssss/execution-feedback-code-repair">执行反馈代码修复研究</a></h3>
-      <p>研究执行反馈能否为小模型代码修复带来稳定、可复现的真实增益。</p>
-      <ul>
-        <li>构建 1,241 条真实错误与 AST 合成错误组成的受控数据</li>
-        <li>完成 AST-only 与等分布 Mixed 对照</li>
-        <li>使用 Docker / Bubblewrap 沙箱隔离与隐藏测试</li>
-        <li>采用配对 Bootstrap、置换检验和 McNemar 检验</li>
-      </ul>
-      <p><code>Qwen2.5-Coder</code> <code>QLoRA</code> <code>Docker</code> <code>HumanEvalFix</code></p>
-    </td>
-  </tr>
-</table>
+### [可验证 Tool-Agent RL](https://github.com/Devilsssssss/verifiable-tool-agent-rl)
+
+用于研究多轮工具调用智能体的有状态 SQLite 环境与严格后训练框架。项目覆盖 5 类零售任务和 10 个可执行工具，独立检查数据库终态、策略合规、目标订单与理由码；所有轨迹均可离线重放审计。最终的稀疏奖励 GRPO 配置在全新盲测集上取得双 Seed **+25.8 pp** 与 **+19.2 pp** 的严格成功率增益。
+
+`Python` `SQLite` `TRL` `GRPO` `Agent 评测`
+
+### [执行反馈代码修复研究](https://github.com/Devilsssssss/execution-feedback-code-repair)
+
+研究执行反馈能否为小模型代码修复带来稳定、可复现的真实增益。项目基于真实错误和 AST 合成错误构建 1,241 条等规模受控数据，在 Docker / Bubblewrap 沙箱中隔离公开与隐藏测试，并使用配对 Bootstrap、置换检验和 McNemar 检验评估结果边界。
+
+`Qwen2.5-Coder` `QLoRA` `Docker` `HumanEvalFix`
 
 ## 技术栈
 
