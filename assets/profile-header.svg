@@ -1,0 +1,39 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="70" y1="12" x2="1130" y2="288" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="0.52" stop-color="#152C54"/>
+      <stop offset="1" stop-color="#3B1D65"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <circle cx="1070" cy="28" r="190" fill="#7C3AED" fill-opacity="0.13"/>
+  <circle cx="1000" cy="290" r="160" fill="#0EA5E9" fill-opacity="0.12"/>
+  <g opacity="0.72">
+    <path d="M840 74L929 115L1018 73L1104 116" stroke="#38BDF8" stroke-width="2"/>
+    <path d="M840 74L840 177L929 219L929 115" stroke="#60A5FA" stroke-width="2"/>
+    <path d="M929 115L929 219L1018 177L1018 73" stroke="#A78BFA" stroke-width="2"/>
+    <path d="M1018 73L1018 177L1104 218L1104 116" stroke="#C4B5FD" stroke-width="2"/>
+    <circle cx="840" cy="74" r="7" fill="#38BDF8" filter="url(#glow)"/>
+    <circle cx="929" cy="115" r="7" fill="#60A5FA" filter="url(#glow)"/>
+    <circle cx="1018" cy="73" r="7" fill="#A78BFA" filter="url(#glow)"/>
+    <circle cx="1104" cy="116" r="7" fill="#C4B5FD" filter="url(#glow)"/>
+    <circle cx="840" cy="177" r="7" fill="#38BDF8"/>
+    <circle cx="929" cy="219" r="7" fill="#60A5FA"/>
+    <circle cx="1018" cy="177" r="7" fill="#A78BFA"/>
+    <circle cx="1104" cy="218" r="7" fill="#C4B5FD"/>
+  </g>
+  <rect x="70" y="55" width="54" height="6" rx="3" fill="url(#accent)"/>
+  <text x="70" y="116" fill="white" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700">Ketong Qian</text>
+  <text x="70" y="159" fill="#BAE6FD" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="600">Verifiable AI Agents · LLM Post-Training</text>
+  <text x="70" y="204" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="19">SFT / LoRA / GRPO · Tool Use · Reward Design · Reproducible Evaluation</text>
+  <text x="70" y="247" fill="#94A3B8" font-family="Consolas, monospace" font-size="16">diagnose → verify → improve</text>
+</svg>
