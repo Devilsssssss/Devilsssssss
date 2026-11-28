@@ -1,0 +1,15 @@
+<svg width="1200" height="96" viewBox="0 0 1200 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="6" y="6" width="1188" height="84" rx="14" fill="#FFFDF7"/>
+  <path d="M22 8 C340 6, 860 10, 1178 8 C1189 8, 1193 14, 1193 24 L1193 72 C1193 83, 1188 88, 1177 88 C850 90, 340 87, 23 88 C12 88, 7 83, 7 72 L7 24 C7 14, 13 8, 22 8 Z" stroke="#1E293B" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- Highlighter behind quote -->
+  <path d="M210 38 Q600 33 990 38 L986 58 Q600 62 214 58 Z" fill="#FEF08A" opacity="0.75"/>
+  <text x="600" y="54" text-anchor="middle" fill="#1E293B" font-family="-apple-system, 'Segoe UI', Georgia, serif" font-size="18" font-style="italic" font-weight="600">“Build environments that can be audited. Train agents whose gains can be reproduced.”</text>
+
+  <!-- Left tiny pencil doodle -->
+  <path d="M72 58 L94 36 L102 44 L80 66 L69 69 Z" fill="#DBEAFE" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M90 40 L98 48" stroke="#1E293B" stroke-width="1.4"/>
+
+  <!-- Right tiny sparkle & check -->
+  <path d="M1112 36 L1115 44 L1123 47 L1115 50 L1112 58 L1109 50 L1101 47 L1109 44 Z" fill="#FACC15" stroke="#1E293B" stroke-width="1.3" stroke-linejoin="round"/>
+</svg>

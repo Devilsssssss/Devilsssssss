@@ -1,39 +1,74 @@
-<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg" x1="70" y1="12" x2="1130" y2="288" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0B1220"/>
-      <stop offset="0.52" stop-color="#152C54"/>
-      <stop offset="1" stop-color="#3B1D65"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#38BDF8"/>
-      <stop offset="1" stop-color="#A78BFA"/>
-    </linearGradient>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="7" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
+    <pattern id="paper-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#D6D3CD"/>
+    </pattern>
   </defs>
-  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
-  <circle cx="1070" cy="28" r="190" fill="#7C3AED" fill-opacity="0.13"/>
-  <circle cx="1000" cy="290" r="160" fill="#0EA5E9" fill-opacity="0.12"/>
-  <g opacity="0.72">
-    <path d="M840 74L929 115L1018 73L1104 116" stroke="#38BDF8" stroke-width="2"/>
-    <path d="M840 74L840 177L929 219L929 115" stroke="#60A5FA" stroke-width="2"/>
-    <path d="M929 115L929 219L1018 177L1018 73" stroke="#A78BFA" stroke-width="2"/>
-    <path d="M1018 73L1018 177L1104 218L1104 116" stroke="#C4B5FD" stroke-width="2"/>
-    <circle cx="840" cy="74" r="7" fill="#38BDF8" filter="url(#glow)"/>
-    <circle cx="929" cy="115" r="7" fill="#60A5FA" filter="url(#glow)"/>
-    <circle cx="1018" cy="73" r="7" fill="#A78BFA" filter="url(#glow)"/>
-    <circle cx="1104" cy="116" r="7" fill="#C4B5FD" filter="url(#glow)"/>
-    <circle cx="840" cy="177" r="7" fill="#38BDF8"/>
-    <circle cx="929" cy="219" r="7" fill="#60A5FA"/>
-    <circle cx="1018" cy="177" r="7" fill="#A78BFA"/>
-    <circle cx="1104" cy="218" r="7" fill="#C4B5FD"/>
-  </g>
-  <rect x="70" y="55" width="54" height="6" rx="3" fill="url(#accent)"/>
-  <text x="70" y="116" fill="white" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700">Ketong Qian</text>
-  <text x="70" y="159" fill="#BAE6FD" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="600">Agentic Reinforcement Learning · Verifiable AI Agents</text>
-  <text x="70" y="204" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="19">Tool Use · Post-Training · Reward Design · Reproducible Evaluation</text>
-  <text x="70" y="247" fill="#94A3B8" font-family="Consolas, monospace" font-size="16">learn → act → verify</text>
+
+  <!-- Warm Sketchbook Paper -->
+  <rect x="6" y="6" width="1188" height="268" rx="18" fill="#FFFDF7"/>
+  <rect x="6" y="6" width="1188" height="268" rx="18" fill="url(#paper-dots)" opacity="0.65"/>
+
+  <!-- Hand-drawn Double Ink Border -->
+  <path d="M24 10 C320 7, 880 12, 1176 9 C1188 9, 1192 15, 1191 28 C1193 95, 1189 195, 1192 252 C1192 264, 1186 270, 1174 270 C860 272, 330 268, 25 271 C13 271, 8 264, 9 252 C7 185, 11 90, 9 27 C9 15, 15 10, 24 10 Z" stroke="#1E293B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M28 14 C350 13, 860 15, 1172 13 C1183 13, 1186 19, 1186 30 C1187 100, 1185 190, 1186 249 C1186 260, 1181 265, 1170 265 C850 266, 340 264, 29 266 C18 266, 14 260, 14 248 C13 180, 15 95, 14 30 C14 19, 19 14, 28 14 Z" stroke="#1E293B" stroke-width="0.9" stroke-opacity="0.35" stroke-linecap="round"/>
+
+  <!-- Left: Marker Highlight Tag -->
+  <path d="M64 44 Q180 40 314 45 L311 68 Q185 71 67 67 Z" fill="#FEF08A" opacity="0.9"/>
+  <text x="76" y="61" fill="#1E293B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">Agentic RL · Verifiable Agents</text>
+
+  <!-- Left: Name & Sketchy Underline -->
+  <text x="66" y="122" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-0.02em">Ketong Qian</text>
+  <path d="M66 132 Q155 137 245 131 T340 133" stroke="#2563EB" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M72 138 Q170 141 328 137" stroke="#93C5FD" stroke-width="2" stroke-linecap="round" fill="none"/>
+
+  <!-- Left: Bio -->
+  <text x="68" y="172" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="500">Post-Training · Multi-Turn Tool Use · Reproducible Eval</text>
+  <text x="68" y="206" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">USTC (Incoming M.Eng.) · Donghua University · Shanghai</text>
+  <text x="68" y="238" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">✎ learn → act → replay → verify</text>
+
+  <!-- Right: Cute Hand-Drawn Agent Doodle -->
+  <!-- Antenna -->
+  <path d="M792 104 Q790 84 795 72" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="796" cy="67" r="5" fill="#FEF08A" stroke="#1E293B" stroke-width="2"/>
+  <!-- Head -->
+  <path d="M744 108 Q792 102 840 108 Q846 142 840 174 Q792 180 744 174 Q738 142 744 108 Z" fill="#EFF6FF" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Visor / Face -->
+  <path d="M756 122 Q792 119 828 122 Q831 142 828 158 Q792 161 756 158 Q753 142 756 122 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Eyes & Smile -->
+  <circle cx="775" cy="138" r="3.5" fill="#1E293B"/>
+  <circle cx="809" cy="138" r="3.5" fill="#1E293B"/>
+  <path d="M784 147 Q792 154 800 147" stroke="#1E293B" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <!-- Body & Arms -->
+  <path d="M762 178 Q792 175 822 178 Q825 204 820 222 Q792 225 764 222 Q759 204 762 178 Z" fill="#F8FAFC" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M760 188 Q738 194 734 210" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <path d="M823 186 Q846 178 854 162" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <!-- Heart/Badge on Chest -->
+  <path d="M786 196 L798 196 L792 206 Z" fill="#BAE6FD" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round"/>
+
+  <!-- Curly Arrow to Note -->
+  <path d="M852 142 Q876 132 894 124" stroke="#1E293B" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round" fill="none"/>
+  <path d="M887 119 L896 123 L890 131" stroke="#1E293B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- Right: Hand-Drawn Note / Checklist Card -->
+  <path d="M906 54 Q1020 48 1134 55 Q1140 135 1133 218 Q1020 224 906 218 Q900 135 906 54 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Tape at Top -->
+  <path d="M992 43 L1048 41 L1045 58 L989 60 Z" fill="#FDE68A" fill-opacity="0.85" stroke="#1E293B" stroke-width="1.2"/>
+
+  <!-- Checklist Items with Marker Highlights -->
+  <text x="926" y="92" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">notebook / checks</text>
+  <path d="M926 100 Q1020 98 1112 101" stroke="#E2E8F0" stroke-width="1.5" stroke-linecap="round"/>
+
+  <rect x="924" y="114" width="184" height="22" rx="4" fill="#DCFCE7"/>
+  <text x="932" y="130" fill="#166534" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">✓ 120/120 replay</text>
+
+  <rect x="924" y="146" width="184" height="22" rx="4" fill="#DBEAFE"/>
+  <text x="932" y="162" fill="#1E40AF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">✓ +25.8 pp GRPO</text>
+
+  <rect x="924" y="178" width="184" height="22" rx="4" fill="#FEF08A"/>
+  <text x="932" y="194" fill="#854D0E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">✓ 108 tests pass</text>
+
+  <!-- Sketchy Sparkles -->
+  <path d="M722 72 L724 80 L732 82 L724 84 L722 92 L720 84 L712 82 L720 80 Z" fill="#FACC15" stroke="#1E293B" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M870 210 L872 216 L878 218 L872 220 L870 226 L868 220 L862 218 L868 216 Z" fill="#93C5FD" stroke="#1E293B" stroke-width="1.1" stroke-linejoin="round"/>
 </svg>
