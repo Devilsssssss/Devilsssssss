@@ -3,6 +3,10 @@
 </div>
 
 <p align="center">
+  <strong>English</strong> · <a href="./README_zh.md">简体中文</a>
+</p>
+
+<p align="center">
   <a href="mailto:18387417302@163.com"><img src="https://img.shields.io/badge/Email-18387417302%40163.com-2563EB?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Location-Shanghai-0F766E?style=flat-square&logo=googlemaps&logoColor=white" alt="Shanghai" />
   <img src="https://img.shields.io/badge/Focus-Agent%20Post--Training-7C3AED?style=flat-square" alt="Agent Post-Training" />
