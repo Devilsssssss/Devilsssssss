@@ -33,7 +33,7 @@
   </g>
   <rect x="70" y="55" width="54" height="6" rx="3" fill="url(#accent)"/>
   <text x="70" y="116" fill="white" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700">Ketong Qian</text>
-  <text x="70" y="159" fill="#BAE6FD" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="600">Verifiable AI Agents · LLM Post-Training</text>
-  <text x="70" y="204" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="19">SFT / LoRA / GRPO · Tool Use · Reward Design · Reproducible Evaluation</text>
-  <text x="70" y="247" fill="#94A3B8" font-family="Consolas, monospace" font-size="16">diagnose → verify → improve</text>
+  <text x="70" y="159" fill="#BAE6FD" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="600">Agentic Reinforcement Learning · Verifiable AI Agents</text>
+  <text x="70" y="204" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="19">Tool Use · Post-Training · Reward Design · Reproducible Evaluation</text>
+  <text x="70" y="247" fill="#94A3B8" font-family="Consolas, monospace" font-size="16">learn → act → verify</text>
 </svg>
