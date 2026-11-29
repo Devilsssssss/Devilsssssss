@@ -65,7 +65,7 @@ I enjoy turning failures into testable hypotheses, building controlled probes, a
 | Project | Focus | Verification & Scale | Key Result |
 | :--- | :--- | :--- | :--- |
 | **[Verifiable Tool-Agent RL](https://github.com/Devilsssssss/verifiable-tool-agent-rl)** | Multi-turn tool-use RL | `108` unit tests · `120/120` offline replay | **+25.8 pp** / **+19.2 pp** dual-seed GRPO gain |
-| **[Execution-Feedback Code Repair](https://github.com/Devilsssssss/execution-feedback-code-repair)** | Code repair post-training | `1,241` controlled examples · Docker / bwrap | Evaluated on **HumanEvalFix (143)** w/ paired stats |
+| **[Execution-Feedback Code Repair](https://github.com/Devilsssssss/execution-feedback-code-repair)** | Code repair post-training | `1,241` controlled examples · Docker / bwrap | Multi-seed replication did not confirm a stable repair-rate gain |
 
 #### 1. [Verifiable Tool-Agent RL](https://github.com/Devilsssssss/verifiable-tool-agent-rl)
 <a href="https://github.com/Devilsssssss/verifiable-tool-agent-rl/actions/workflows/test.yml"><img src="https://github.com/Devilsssssss/verifiable-tool-agent-rl/actions/workflows/test.yml/badge.svg" alt="Test status" /></a>
@@ -73,7 +73,7 @@ I enjoy turning failures into testable hypotheses, building controlled probes, a
 
 - **Environment**: Stateful SQLite environment with **10 executable tools** across **5 retail task families**, independently verifying terminal state, policy compliance, target inspection, and reason codes.
 - **Reproducibility**: All **120/120** rollouts pass deterministic offline replay; **108** automated tests guard environment and verifier invariants.
-- **Outcome**: Final sparse-reward **GRPO** setup achieved dual-seed gains of **+25.8 pp** and **+19.2 pp** on a fresh blind evaluation set.
+- **Outcome**: Eliminated SFT's first-item shortcut (`+37.5 pp`) and achieved verified dual-seed sparse-reward **GRPO** gains of **+25.8 pp** (`61 → 92/120`, 95% CI `[+18.3, +33.3]`) and **+19.2 pp** (`68 → 91/120`, 95% CI `[+11.7, +26.7]`) on a fresh entity-isolated 120-task blind set.
 
 <details>
 <summary>🔍 Architecture Sketch & Key Insight</summary>

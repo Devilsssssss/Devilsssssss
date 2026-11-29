@@ -65,7 +65,7 @@
 | 项目 | 研究聚焦 | 验证与规模 | 核心结果 |
 | :--- | :--- | :--- | :--- |
 | **[可验证 Tool-Agent RL](https://github.com/Devilsssssss/verifiable-tool-agent-rl)** | 多轮工具调用 RL | `108` 项测试 · `120/120` 离线重放 | 盲测双 Seed 严格成功率 **+25.8 pp** / **+19.2 pp** |
-| **[执行反馈代码修复研究](https://github.com/Devilsssssss/execution-feedback-code-repair)** | 代码修复后训练 | `1,241` 受控数据 · Docker / bwrap | **HumanEvalFix (143)** 配对显著性评测 |
+| **[执行反馈代码修复研究](https://github.com/Devilsssssss/execution-feedback-code-repair)** | 代码修复后训练 | `1,241` 受控数据 · Docker / bwrap | 多 Seed 复验未能确认稳定的修复率增益 |
 
 #### 1. [可验证 Tool-Agent RL](https://github.com/Devilsssssss/verifiable-tool-agent-rl)
 <a href="https://github.com/Devilsssssss/verifiable-tool-agent-rl/actions/workflows/test.yml"><img src="https://github.com/Devilsssssss/verifiable-tool-agent-rl/actions/workflows/test.yml/badge.svg" alt="测试状态" /></a>
@@ -73,7 +73,7 @@
 
 - **环境设计**：有状态 SQLite 环境，覆盖 **5 类零售任务**与 **10 个可执行工具**，独立检查数据库终态、策略合规、目标订单与理由码。
 - **可复现性**：**120/120** 条轨迹均通过确定性离线重放审计；**108** 项自动化测试保障环境与验证器不变量。
-- **实验结论**：稀疏奖励 **GRPO** 配置在全新盲测集上取得双 Seed **+25.8 pp** 与 **+19.2 pp** 的严格成功率增益。
+- **实验结论**：消除了 SFT 的首项捷径（**+37.5 pp**），最终稀疏奖励 **GRPO** 在实体完全隔离的 120 题盲测集上取得双 Seed 严格成功率增益：**+25.8 pp**（`61 → 92/120`, 95% CI `[+18.3, +33.3]`）与 **+19.2 pp**（`68 → 91/120`, 95% CI `[+11.7, +26.7]`）。
 
 <details>
 <summary>🔍 手绘架构图与核心实验发现</summary>
