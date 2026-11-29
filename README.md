@@ -140,9 +140,9 @@ I enjoy turning failures into testable hypotheses, building controlled probes, a
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Devilsssssss/Devilsssssss/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Devilsssssss/Devilsssssss/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/Devilsssssss/Devilsssssss/output/github-snake.svg" width="100%" alt="Contribution Snake" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Devilsssssss/Devilsssssss/blob/output/github-snake-dark.svg?raw=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/Devilsssssss/Devilsssssss/blob/output/github-snake.svg?raw=true" />
+    <img src="https://github.com/Devilsssssss/Devilsssssss/blob/output/github-snake.svg?raw=true" width="100%" alt="Contribution Snake" />
   </picture>
 </p>
 
