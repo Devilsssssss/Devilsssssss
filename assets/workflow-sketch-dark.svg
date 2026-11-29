@@ -1,0 +1,29 @@
+<svg width="1200" height="130" viewBox="0 0 1200 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="6" y="6" width="1188" height="118" rx="16" fill="#131720"/>
+  <path d="M22 8 C340 6, 860 10, 1178 8 C1190 8, 1194 14, 1193 26 C1194 55, 1192 85, 1193 106 C1193 118, 1188 123, 1176 123 C850 125, 340 121, 23 123 C12 123, 7 117, 7 105 C6 75, 8 45, 7 25 C7 14, 13 8, 22 8 Z" stroke="#CBD5E1" stroke-opacity="0.7" stroke-width="1.8" stroke-linecap="round"/>
+
+  <path d="M46 30 Q145 27 244 31 Q249 65 244 98 Q145 102 46 98 Q41 65 46 30 Z" fill="#713F12" fill-opacity="0.4" stroke="#FDE047" stroke-opacity="0.75" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="145" y="56" text-anchor="middle" fill="#FEF08A" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="700">1. Failure Probe</text>
+  <text x="145" y="80" text-anchor="middle" fill="#CBD5E1" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12.5">Shortcuts · Zero-Var</text>
+
+  <path d="M254 64 Q282 54 310 64" stroke="#CBD5E1" stroke-width="1.8" stroke-dasharray="4 3" stroke-linecap="round" fill="none"/>
+  <path d="M304 59 L312 64 L304 69" stroke="#CBD5E1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <path d="M324 30 Q430 27 536 31 Q541 65 536 98 Q430 102 324 98 Q319 65 324 30 Z" fill="#1E3A8A" fill-opacity="0.4" stroke="#60A5FA" stroke-opacity="0.75" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="430" y="56" text-anchor="middle" fill="#BFDBFE" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="700">2. Verifiable Env</text>
+  <text x="430" y="80" text-anchor="middle" fill="#CBD5E1" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12.5">SQLite · Docker Sandbox</text>
+
+  <path d="M546 64 Q574 74 602 64" stroke="#CBD5E1" stroke-width="1.8" stroke-dasharray="4 3" stroke-linecap="round" fill="none"/>
+  <path d="M596 59 L604 64 L596 69" stroke="#CBD5E1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <path d="M616 30 Q725 27 834 31 Q839 65 834 98 Q725 102 616 98 Q611 65 616 30 Z" fill="#4C1D95" fill-opacity="0.4" stroke="#A78BFA" stroke-opacity="0.75" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="725" y="56" text-anchor="middle" fill="#DDD6FE" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="700">3. Post-Training</text>
+  <text x="725" y="80" text-anchor="middle" fill="#CBD5E1" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12.5">SFT / LoRA / Sparse GRPO</text>
+
+  <path d="M844 64 Q872 54 900 64" stroke="#CBD5E1" stroke-width="1.8" stroke-dasharray="4 3" stroke-linecap="round" fill="none"/>
+  <path d="M894 59 L902 64 L894 69" stroke="#CBD5E1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <path d="M914 30 Q1034 27 1154 31 Q1159 65 1154 98 Q1034 102 914 98 Q909 65 914 30 Z" fill="#14532D" fill-opacity="0.45" stroke="#4ADE80" stroke-opacity="0.75" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="1034" y="56" text-anchor="middle" fill="#86EFAC" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="700">4. Replay &amp; Stats ✓</text>
+  <text x="1034" y="80" text-anchor="middle" fill="#CBD5E1" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12.5">Multi-Seed · Paired Tests</text>
+</svg>

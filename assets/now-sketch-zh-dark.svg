@@ -1,0 +1,21 @@
+<svg width="1200" height="145" viewBox="0 0 1200 145" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="6" y="6" width="1188" height="133" rx="16" fill="#131720"/>
+  <path d="M22 8 C340 6, 860 10, 1178 8 C1190 8, 1194 14, 1193 26 L1193 119 C1193 131, 1188 137, 1176 137 C850 139, 340 135, 23 137 C12 137, 7 131, 7 119 L7 26 C7 14, 13 8, 22 8 Z" stroke="#CBD5E1" stroke-opacity="0.7" stroke-width="1.8" stroke-linecap="round"/>
+
+  <path d="M556 1 L644 0 L640 16 L552 17 Z" fill="#FACC15" fill-opacity="0.35" stroke="#FDE047" stroke-opacity="0.7" stroke-width="1.2"/>
+
+  <rect x="34" y="34" width="356" height="84" rx="10" fill="#713F12" fill-opacity="0.35" stroke="#FDE047" stroke-opacity="0.7" stroke-width="1.4"/>
+  <text x="52" y="59" fill="#FDE047" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">01 · 多轮信用分配</text>
+  <text x="52" y="83" fill="#F8FAFC" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600">多轮 GRPO 与稀疏奖励塑形</text>
+  <text x="52" y="103" fill="#94A3B8" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5">缓解稀疏奖励下的组内零方差问题</text>
+
+  <rect x="422" y="34" width="356" height="84" rx="10" fill="#1E3A8A" fill-opacity="0.35" stroke="#60A5FA" stroke-opacity="0.7" stroke-width="1.4"/>
+  <text x="440" y="59" fill="#60A5FA" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">02 · 失败模式诊断</text>
+  <text x="440" y="83" fill="#F8FAFC" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600">策略捷径与模式塌缩探针</text>
+  <text x="440" y="103" fill="#94A3B8" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5">基于确定性离线重放逐条审计轨迹</text>
+
+  <rect x="810" y="34" width="356" height="84" rx="10" fill="#14532D" fill-opacity="0.35" stroke="#4ADE80" stroke-opacity="0.7" stroke-width="1.4"/>
+  <text x="828" y="59" fill="#4ADE80" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">03 · 可复现评测</text>
+  <text x="828" y="83" fill="#F8FAFC" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600">防泄漏智能体基准与统计</text>
+  <text x="828" y="103" fill="#94A3B8" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5">多 Seed 复验与配对显著性检验</text>
+</svg>

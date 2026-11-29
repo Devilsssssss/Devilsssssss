@@ -1,0 +1,23 @@
+<svg width="1200" height="145" viewBox="0 0 1200 145" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="6" y="6" width="1188" height="133" rx="16" fill="#FFFDF7"/>
+  <path d="M22 8 C340 6, 860 10, 1178 8 C1190 8, 1194 14, 1193 26 L1193 119 C1193 131, 1188 137, 1176 137 C850 139, 340 135, 23 137 C12 137, 7 131, 7 119 L7 26 C7 14, 13 8, 22 8 Z" stroke="#1E293B" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Cute Sticky Tape -->
+  <path d="M556 1 L644 0 L640 16 L552 17 Z" fill="#FDE68A" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.2"/>
+
+  <!-- 3 Sticky Items -->
+  <rect x="34" y="34" width="356" height="84" rx="10" fill="#FEF9C3" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="52" y="59" fill="#854D0E" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">01 · CREDIT ASSIGNMENT</text>
+  <text x="52" y="83" fill="#1E293B" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="600">Multi-turn GRPO &amp; reward shaping</text>
+  <text x="52" y="103" fill="#475569" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12.5">Avoiding zero-variance groups in sparse tasks</text>
+
+  <rect x="422" y="34" width="356" height="84" rx="10" fill="#DBEAFE" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="440" y="59" fill="#1E40AF" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">02 · DIAGNOSTICS</text>
+  <text x="440" y="83" fill="#1E293B" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="600">Shortcut &amp; mode-collapse probes</text>
+  <text x="440" y="103" fill="#475569" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12.5">Auditing rollouts via deterministic replay</text>
+
+  <rect x="810" y="34" width="356" height="84" rx="10" fill="#DCFCE7" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="828" y="59" fill="#166534" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">03 · VERIFIABLE EVAL</text>
+  <text x="828" y="83" fill="#1E293B" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="600">Leakage-resistant agent benchmarks</text>
+  <text x="828" y="103" fill="#475569" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12.5">Multi-seed validation &amp; paired statistics</text>
+</svg>

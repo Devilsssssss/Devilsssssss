@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="./assets/profile-header.svg" width="100%" alt="Ketong Qian — Agentic RL & Verifiable Agents" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-header.svg">
+    <img src="./assets/profile-header.svg" width="100%" alt="Ketong Qian — Agentic RL & Verifiable Agents" />
+  </picture>
 </div>
 
 <p align="center">
@@ -35,7 +39,23 @@ I enjoy turning failures into testable hypotheses, building controlled probes, a
 - 📏 **Reliable Agent Evaluation** — offline trajectory replay, leakage-resistant splits, multi-seed experiments, and paired statistics
 
 <p align="center">
-  <img src="./assets/workflow-sketch.svg" width="100%" alt="Research Workflow: Failure Probe -> Verifiable Env -> Post-Training -> Replay & Stats" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/workflow-sketch-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/workflow-sketch.svg">
+    <img src="./assets/workflow-sketch.svg" width="100%" alt="Research Workflow: Failure Probe -> Verifiable Env -> Post-Training -> Replay & Stats" />
+  </picture>
+</p>
+
+<p align="center"><img src="./assets/divider-sketch.svg" width="100%" alt="" /></p>
+
+### 📌 Now
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/now-sketch-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/now-sketch.svg">
+    <img src="./assets/now-sketch.svg" width="100%" alt="Current focus: Credit Assignment, Diagnostics, and Verifiable Eval" />
+  </picture>
 </p>
 
 <p align="center"><img src="./assets/divider-sketch.svg" width="100%" alt="" /></p>
@@ -55,6 +75,21 @@ I enjoy turning failures into testable hypotheses, building controlled probes, a
 - **Reproducibility**: All **120/120** rollouts pass deterministic offline replay; **108** automated tests guard environment and verifier invariants.
 - **Outcome**: Final sparse-reward **GRPO** setup achieved dual-seed gains of **+25.8 pp** and **+19.2 pp** on a fresh blind evaluation set.
 
+<details>
+<summary>🔍 Architecture Sketch & Key Insight</summary>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-rl-sketch-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/proj-rl-sketch.svg">
+    <img src="./assets/proj-rl-sketch.svg" width="100%" alt="Verifiable Tool-Agent RL Architecture Sketch" />
+  </picture>
+</p>
+
+> Rather than relying on surface-level answer matching, every rollout is audited against database state transitions and policy rules. Read the full note in [verifiable-tool-agent-rl-notes.md](./notes/verifiable-tool-agent-rl-notes.md) (中文).
+
+</details>
+
 #### 2. [Execution-Feedback Code Repair](https://github.com/Devilsssssss/execution-feedback-code-repair)
 <a href="https://github.com/Devilsssssss/execution-feedback-code-repair/actions/workflows/ci.yml"><img src="https://github.com/Devilsssssss/execution-feedback-code-repair/actions/workflows/ci.yml/badge.svg" alt="CI status" /></a>
 
@@ -62,7 +97,29 @@ I enjoy turning failures into testable hypotheses, building controlled probes, a
 - **Data & Sandbox**: **1,241** matched examples built from real and AST-synthesized bugs; public and hidden tests strictly isolated via **Docker / Bubblewrap** sandboxes.
 - **Evaluation**: Assessed on **HumanEvalFix (143)** with paired bootstrap, permutation, and McNemar significance tests.
 
----
+<details>
+<summary>🔍 Architecture Sketch & Key Insight</summary>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-repair-sketch-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/proj-repair-sketch.svg">
+    <img src="./assets/proj-repair-sketch.svg" width="100%" alt="Execution-Feedback Code Repair Architecture Sketch" />
+  </picture>
+</p>
+
+> Isolating public vs. hidden tests in Docker/bwrap and applying paired statistical tests separates genuine repair capability from distribution artifacts. Read the note in [execution-feedback-code-repair-notes.md](./notes/execution-feedback-code-repair-notes.md) (中文).
+
+</details>
+
+<p align="center"><img src="./assets/divider-sketch.svg" width="100%" alt="" /></p>
+
+### 📝 Technical Notes
+
+- 📓 **[从零方差奖励到 +25.8 pp：可验证 Tool-Agent RL 的环境与诊断笔记](./notes/verifiable-tool-agent-rl-notes.md)** — Failure-mode diagnostics, 4-way verifier checks, and offline replay methodology.
+- 📓 **[执行反馈真的能稳定提升小模型代码修复吗？受控实验与统计边界](./notes/execution-feedback-code-repair-notes.md)** — Controlled 1,241-sample design, sandbox isolation, and paired significance testing.
+
+<p align="center"><img src="./assets/divider-sketch.svg" width="100%" alt="" /></p>
 
 ### ⚙️ Tech Stack
 
@@ -74,11 +131,27 @@ I enjoy turning failures into testable hypotheses, building controlled probes, a
 </p>
 
 <p align="center">
-  <img src="./assets/tech-sketch.svg" width="100%" alt="Post-Training & RL and Infra & Rigorous Eval tech stack" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-sketch-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech-sketch.svg">
+    <img src="./assets/tech-sketch.svg" width="100%" alt="Post-Training & RL and Infra & Rigorous Eval tech stack" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Devilsssssss/Devilsssssss/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Devilsssssss/Devilsssssss/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/Devilsssssss/Devilsssssss/output/github-snake.svg" width="100%" alt="Contribution Snake" />
+  </picture>
 </p>
 
 <p align="center"><img src="./assets/divider-sketch.svg" width="100%" alt="" /></p>
 
 <p align="center">
-  <img src="./assets/footer-sketch.svg" width="100%" alt="Build environments that can be audited. Train agents whose gains can be reproduced." />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-sketch-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-sketch.svg">
+    <img src="./assets/footer-sketch.svg" width="100%" alt="Build environments that can be audited. Train agents whose gains can be reproduced." />
+  </picture>
 </p>

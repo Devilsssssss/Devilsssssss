@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="./assets/profile-header-zh.svg" width="100%" alt="钱柯彤 — 智能体强化学习与可验证大模型智能体" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-zh-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-header-zh.svg">
+    <img src="./assets/profile-header-zh.svg" width="100%" alt="钱柯彤 — 智能体强化学习与可验证大模型智能体" />
+  </picture>
 </div>
 
 <p align="center">
@@ -35,7 +39,23 @@
 - 📏 **可靠的智能体评测**：离线轨迹重放、防数据泄漏划分、多 Seed 复验与配对统计分析
 
 <p align="center">
-  <img src="./assets/workflow-sketch-zh.svg" width="100%" alt="研究工作流：失败探针诊断 -> 可验证环境 -> 后训练优化 -> 重放与统计" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/workflow-sketch-zh-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/workflow-sketch-zh.svg">
+    <img src="./assets/workflow-sketch-zh.svg" width="100%" alt="研究工作流：失败探针诊断 -> 可验证环境 -> 后训练优化 -> 重放与统计" />
+  </picture>
+</p>
+
+<p align="center"><img src="./assets/divider-sketch.svg" width="100%" alt="" /></p>
+
+### 📌 近期关注
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/now-sketch-zh-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/now-sketch-zh.svg">
+    <img src="./assets/now-sketch-zh.svg" width="100%" alt="近期关注：多轮信用分配、失败模式诊断与可复现评测" />
+  </picture>
 </p>
 
 <p align="center"><img src="./assets/divider-sketch.svg" width="100%" alt="" /></p>
@@ -55,6 +75,21 @@
 - **可复现性**：**120/120** 条轨迹均通过确定性离线重放审计；**108** 项自动化测试保障环境与验证器不变量。
 - **实验结论**：稀疏奖励 **GRPO** 配置在全新盲测集上取得双 Seed **+25.8 pp** 与 **+19.2 pp** 的严格成功率增益。
 
+<details>
+<summary>🔍 手绘架构图与核心实验发现</summary>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-rl-sketch-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/proj-rl-sketch.svg">
+    <img src="./assets/proj-rl-sketch.svg" width="100%" alt="可验证 Tool-Agent RL 架构图" />
+  </picture>
+</p>
+
+> 不依赖表面的文本匹配，而是对每条轨迹的数据库终态变更与业务策略合规性进行独立审计。完整技术笔记见：[verifiable-tool-agent-rl-notes.md](./notes/verifiable-tool-agent-rl-notes.md)。
+
+</details>
+
 #### 2. [执行反馈代码修复研究](https://github.com/Devilsssssss/execution-feedback-code-repair)
 <a href="https://github.com/Devilsssssss/execution-feedback-code-repair/actions/workflows/ci.yml"><img src="https://github.com/Devilsssssss/execution-feedback-code-repair/actions/workflows/ci.yml/badge.svg" alt="CI 状态" /></a>
 
@@ -62,7 +97,29 @@
 - **数据与沙箱**：基于真实错误和 AST 合成错误构建 **1,241** 条等规模受控数据；在 **Docker / Bubblewrap** 沙箱中严格隔离公开与隐藏测试。
 - **统计评测**：在 **HumanEvalFix (143)** 上结合配对 Bootstrap、置换检验和 McNemar 检验评估结果边界。
 
----
+<details>
+<summary>🔍 手绘架构图与核心实验发现</summary>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-repair-sketch-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/proj-repair-sketch.svg">
+    <img src="./assets/proj-repair-sketch.svg" width="100%" alt="执行反馈代码修复架构图" />
+  </picture>
+</p>
+
+> 通过 Docker / Bubblewrap 严格隔离公开与隐藏测试，并结合配对统计检验，将真实修复能力与数据分布伪影区分开来。完整技术笔记见：[execution-feedback-code-repair-notes.md](./notes/execution-feedback-code-repair-notes.md)。
+
+</details>
+
+<p align="center"><img src="./assets/divider-sketch.svg" width="100%" alt="" /></p>
+
+### 📝 技术笔记
+
+- 📓 **[从零方差奖励到 +25.8 pp：可验证 Tool-Agent RL 的环境与诊断笔记](./notes/verifiable-tool-agent-rl-notes.md)** — 失败模式诊断、四重独立验证与离线重放方法论。
+- 📓 **[执行反馈真的能稳定提升小模型代码修复吗？受控实验与统计边界](./notes/execution-feedback-code-repair-notes.md)** — 1,241 条受控数据构建、沙箱隔离与配对显著性检验。
+
+<p align="center"><img src="./assets/divider-sketch.svg" width="100%" alt="" /></p>
 
 ### ⚙️ 技术栈
 
@@ -74,11 +131,27 @@
 </p>
 
 <p align="center">
-  <img src="./assets/tech-sketch-zh.svg" width="100%" alt="后训练与强化学习、沙箱与严格评测技术栈" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-sketch-zh-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech-sketch-zh.svg">
+    <img src="./assets/tech-sketch-zh.svg" width="100%" alt="后训练与强化学习、沙箱与严格评测技术栈" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Devilsssssss/Devilsssssss/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Devilsssssss/Devilsssssss/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/Devilsssssss/Devilsssssss/output/github-snake.svg" width="100%" alt="Contribution Snake" />
+  </picture>
 </p>
 
 <p align="center"><img src="./assets/divider-sketch.svg" width="100%" alt="" /></p>
 
 <p align="center">
-  <img src="./assets/footer-sketch-zh.svg" width="100%" alt="构建可审计的环境，训练增益可复现的智能体。" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-sketch-zh-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-sketch-zh.svg">
+    <img src="./assets/footer-sketch-zh.svg" width="100%" alt="构建可审计的环境，训练增益可复现的智能体。" />
+  </picture>
 </p>

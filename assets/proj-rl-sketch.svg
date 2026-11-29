@@ -1,0 +1,38 @@
+<svg width="1100" height="136" viewBox="0 0 1100 136" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="4" width="1092" height="128" rx="14" fill="#FFFDF7" stroke="#1E293B" stroke-width="1.6"/>
+  <text x="28" y="30" fill="#64748B" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ARCHITECTURE SKETCH · VERIFIABLE TOOL-AGENT RL</text>
+
+  <!-- Box 1: Policy -->
+  <rect x="28" y="46" width="210" height="66" rx="10" fill="#EDE9FE" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="133" y="74" text-anchor="middle" fill="#1E293B" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="700">Policy (GRPO)</text>
+  <text x="133" y="96" text-anchor="middle" fill="#475569" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12">Multi-turn tool calls</text>
+
+  <!-- Arrow 1<->2 -->
+  <path d="M244 72 H288" stroke="#1E293B" stroke-width="1.6" stroke-linecap="round"/>
+  <polygon points="292,72 285,68 285,76" fill="#1E293B"/>
+  <path d="M292 86 H248" stroke="#1E293B" stroke-width="1.6" stroke-dasharray="3 3" stroke-linecap="round"/>
+  <polygon points="244,86 251,82 251,90" fill="#1E293B"/>
+
+  <!-- Box 2: SQLite Env -->
+  <rect x="298" y="46" width="236" height="66" rx="10" fill="#DBEAFE" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="416" y="74" text-anchor="middle" fill="#1E293B" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="700">SQLite Retail Env</text>
+  <text x="416" y="96" text-anchor="middle" fill="#475569" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12">10 tools · 5 task families</text>
+
+  <!-- Arrow 2->3 -->
+  <path d="M540 79 H584" stroke="#1E293B" stroke-width="1.6" stroke-linecap="round"/>
+  <polygon points="588,79 581,75 581,83" fill="#1E293B"/>
+
+  <!-- Box 3: Verifier -->
+  <rect x="594" y="46" width="246" height="66" rx="10" fill="#FEF9C3" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="717" y="74" text-anchor="middle" fill="#1E293B" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="700">Independent Verifier</text>
+  <text x="717" y="96" text-anchor="middle" fill="#475569" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12">State · Policy · Reason codes</text>
+
+  <!-- Arrow 3->4 -->
+  <path d="M846 79 H884" stroke="#1E293B" stroke-width="1.6" stroke-linecap="round"/>
+  <polygon points="888,79 881,75 881,83" fill="#1E293B"/>
+
+  <!-- Box 4: Result -->
+  <rect x="894" y="46" width="178" height="66" rx="10" fill="#DCFCE7" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="983" y="74" text-anchor="middle" fill="#166534" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="700">+25.8 / +19.2 pp</text>
+  <text x="983" y="96" text-anchor="middle" fill="#166534" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12">120/120 replay · 108 tests</text>
+</svg>
